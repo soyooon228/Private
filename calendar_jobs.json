@@ -1,10 +1,4 @@
 {
-  "306888": {
-    "title": "한전KDN(주) 보안관제 프로젝트 계약근로자 채용공고",
-    "inst": "한전KDN",
-    "deadline": "20261130",
-    "url": "https://."
-  },
   "307067": {
     "title": "2026년 제2차 신용보증재단중앙회 신입직원(5급) 공개채용",
     "inst": "신용보증재단중앙회",
@@ -34,5 +28,11 @@
     "inst": "한국상하수도협회",
     "deadline": "20261215",
     "url": "https://kwwa.recruiter.co.kr/ "
+  },
+  "307675": {
+    "title": "기술직 6급 전산행정(정보보호팀) 채용 공고",
+    "inst": "국립중앙의료원",
+    "deadline": "20261216",
+    "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274151"
   }
 }
